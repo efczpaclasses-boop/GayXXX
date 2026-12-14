@@ -3,6 +3,6 @@
   "description": "This Repo Contains NSFW Content!",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/efczpaclasses-boop/GayXXX/builds/BLxplugins.json"
+    "https://cdn.jsdelivr.net/gh/efczpaclasses-boop/GayXXX@install-cdn/BLxplugins.json"
   ]
 }
